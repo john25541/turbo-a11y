@@ -7,10 +7,20 @@
     ".": "./app/assets/javascripts/turbo-a11y.js"
   },
   "files": [
-    "app/assets/javascripts/turbo-a11y.js"
+    "app/assets/javascripts/turbo-a11y.js",
+    "CHANGELOG.md"
   ],
   "keywords": ["turbo", "hotwire", "accessibility", "a11y", "screen-reader", "focus", "aria-live"],
   "license": "MIT",
+  "author": "Nguyễn Văn Lộc",
+  "homepage": "https://github.com/john25541/turbo-a11y#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/john25541/turbo-a11y.git"
+  },
+  "bugs": {
+    "url": "https://github.com/john25541/turbo-a11y/issues"
+  },
   "sideEffects": true,
   "peerDependencies": {
     "@hotwired/turbo": ">=7.2"
