@@ -165,6 +165,13 @@ npm test            # Playwright: library pages and the demo Rails app
 bundle exec rake    # Ruby: engine, helpers, Capybara matchers
 ```
 
+## Releasing
+
+1. Bump the version in `package.json` and `lib/turbo/a11y/version.rb`, and add it to `CHANGELOG.md`.
+2. Commit, then tag and push: `git tag v0.1.1 && git push origin master v0.1.1`.
+3. The *Release npm* workflow runs the tests and publishes to npm through trusted publishing (no token).
+4. Publish the gem: `gem build turbo-a11y.gemspec && gem push turbo-a11y-0.1.1.gem`.
+
 ## License
 
 MIT
