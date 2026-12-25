@@ -1,5 +1,7 @@
 # turbo-a11y
 
+[![CI](https://github.com/john25541/turbo-a11y/actions/workflows/ci.yml/badge.svg)](https://github.com/john25541/turbo-a11y/actions/workflows/ci.yml)
+
 Screen reader announcements and focus management for [Turbo](https://turbo.hotwired.dev) Drive, Frames and Streams.
 
 Turbo Drive swaps the `<body>` without a full page load. That makes apps fast, but assistive technology no longer learns that the page changed:
