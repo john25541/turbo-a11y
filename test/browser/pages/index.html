@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><title>Home - Demo</title><meta charset="utf-8"><script type="module">import "/turbo.js"; import { config } from "/turbo-a11y.js"; window.turboA11yConfig = config</script></head>
+<body>
+<nav><a id="about-link" href="/about">About</a> <a href="/about#team">Team</a> <a href="/form">Form</a> <a href="/autofocus">Search</a> <a href="/custom">Custom</a></nav>
+<main>
+<h1>Home</h1>
+<p><a href="/about">Read about us</a></p>
+<p><a href="/?sort=new" data-turbo-action="replace">Sort</a></p>
+<turbo-frame id="list" data-turbo-a11y-announce>
+<h2>Page 1</h2>
+<a id="next-page" href="/frame-2">Next page</a>
+</turbo-frame>
+<form action="/announce" method="post"><button id="save">Save</button></form>
+<form action="/announce-assertive" method="post"><button id="pay">Pay</button></form>
+</main>
+</body>
+</html>
