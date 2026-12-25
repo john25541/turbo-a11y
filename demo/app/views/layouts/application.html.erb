@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title><%= content_for(:title) %> - turbo-a11y demo</title>
+    <%= yield :head %>
+    <%= javascript_importmap_tags "demo" %>
+    <style>
+      body { font: 18px/1.5 system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem }
+      nav a { margin-right: 1rem }
+      turbo-frame { display: block; border: 1px solid; padding: 1rem; margin: 1rem 0 }
+    </style>
+  </head>
+  <body>
+    <nav aria-label="Main">
+      <%= link_to "Home", root_path %>
+      <%= link_to "About", page_path("about") %>
+      <%= link_to "Contact", page_path("contact") %>
+      <%= link_to "Results", results_path %>
+    </nav>
+    <main><%= yield %></main>
+  </body>
+</html>

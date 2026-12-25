@@ -1,0 +1,8 @@
+<% content_for :title, @title %>
+<h1><%= @title %></h1>
+<p>Move around with Tab and Enter while a screen reader is running.</p>
+<%= turbo_frame_tag "list", data: { turbo_a11y_announce: "" } do %>
+  <h2>Page 1 of the list</h2>
+  <%= link_to "Next page", list_page_path(2) %>
+<% end %>
+<%= button_to "Save", save_path %>

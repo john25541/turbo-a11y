@@ -1,0 +1,4 @@
+<%= turbo_frame_tag "list" do %>
+  <h2>Page <%= @number %> of the list</h2>
+  <%= link_to "Next page", list_page_path(@number + 1) %>
+<% end %>
