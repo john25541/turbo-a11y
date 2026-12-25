@@ -1,0 +1,25 @@
+{
+  "name": "turbo-a11y",
+  "version": "0.1.0",
+  "description": "Screen reader announcements and focus management for Turbo Drive, Frames and Streams",
+  "type": "module",
+  "exports": {
+    ".": "./app/assets/javascripts/turbo-a11y.js"
+  },
+  "files": [
+    "app/assets/javascripts/turbo-a11y.js"
+  ],
+  "keywords": ["turbo", "hotwire", "accessibility", "a11y", "screen-reader", "focus", "aria-live"],
+  "license": "MIT",
+  "sideEffects": true,
+  "peerDependencies": {
+    "@hotwired/turbo": ">=7.2"
+  },
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@hotwired/turbo": "^8.0.23",
+    "@playwright/test": "^1.66.1"
+  }
+}
