@@ -1,6 +1,6 @@
 {
   "name": "turbo-a11y",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Screen reader announcements and focus management for Turbo Drive, Frames and Streams",
   "type": "module",
   "exports": {
@@ -10,7 +10,15 @@
     "app/assets/javascripts/turbo-a11y.js",
     "CHANGELOG.md"
   ],
-  "keywords": ["turbo", "hotwire", "accessibility", "a11y", "screen-reader", "focus", "aria-live"],
+  "keywords": [
+    "turbo",
+    "hotwire",
+    "accessibility",
+    "a11y",
+    "screen-reader",
+    "focus",
+    "aria-live"
+  ],
   "license": "MIT",
   "author": "Nguyễn Văn Lộc",
   "homepage": "https://github.com/john25541/turbo-a11y#readme",

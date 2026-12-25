@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 (2026-12-25)
+
+- Released from GitHub Actions with trusted publishing to npm and RubyGems. No library changes.
+
 ## 0.1.0 (2026-12-25)
 
 - Announce Turbo Drive visits in a polite live region (page title, or a `turbo-a11y-announce` meta tag).
